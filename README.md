@@ -144,7 +144,7 @@ Copier le fichier `.env.example` sous le nom `.env`, puis renseigner les paramè
 DATABASE_URL=mysql+pymysql://UTILISATEUR:MOT_DE_PASSE@HOTE:PORT/NOM_BASE
 ```
 
-Le fichier `.env` contient vos paramètres personnels de connexion. Il ne doit pas être publié sur GitHub.
+Le fichier `.env` contient vos paramètres personnels de connexion. Il est personnel .
 
 ### 4. Lancer le programme
 
