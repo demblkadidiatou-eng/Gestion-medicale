@@ -39,40 +39,35 @@ Gestion-medicale/
 ├── requirements.txt
 └── README.md
 ```
+## Installation et exécution
 
-## Installation
-
-1. Cloner le dépôt :
+### 1. Cloner le dépôt
 
 ```bash
 git clone <URL_DU_DEPOT>
 cd gestion-medicale-python
 ```
 
-2. Créer un environnement virtuel :
-
-```bash
-python -m venv .venv
-```
-
-3. Activer l'environnement virtuel sous Windows :
-
-```bash
-.venv\Scripts\activate
-```
-
-4. Installer les dépendances :
+### 2. Installer les dépendances
 
 ```bash
 pip install -r requirements.txt
 ```
 
-5. Configurer la connexion MySQL en créant un fichier `.env` à partir de `.env.example`, puis renseigner la variable `DATABASE_URL`.
+### 3. Configurer la base de données
 
-6. Lancer le programme :
+Créer une base de données MySQL, puis renseigner les paramètres de connexion dans un fichier `.env`, à partir du modèle `.env.example`.
 
+### 4. Exécuter le projet
+
+**Windows :**
 ```bash
 python src/projet.py
+```
+
+**Linux / macOS :**
+```bash
+python3 src/projet.py
 ```
 
 ## Rapport
